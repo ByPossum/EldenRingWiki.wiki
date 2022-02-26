@@ -46,6 +46,10 @@ Sold by: Nomadic Merchant
 
 Found in: Chest outside Stormveil Wall
 
+Dropped by:
+
+Sold by:
+
 # Light Bows
 ## Short Bow
 
