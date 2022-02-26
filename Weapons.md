@@ -13,7 +13,7 @@ Found in:
 
 Dropped by:
 
-Sold by: Nomadic Merchant
+Sold by: Elleh Beach Nomadic Merchant
 
 # Greatswords
 ## Lordsworn's Greatsword
@@ -40,7 +40,7 @@ Found in:
 
 Dropped by:
 
-Sold by: Nomadic Merchant
+Sold by: Elleh Beach Nomadic Merchant
 # Flails
 ## Flail
 
@@ -57,4 +57,21 @@ Found in:
 
 Dropped by:
 
-Sold by: Nomadic Merchant
+Sold by: Elleh Beach Nomadic Merchant
+
+# Small Shield
+# Iron Roundshield
+
+Found in:
+
+Dropped by:
+
+Sold by: Merchant Kalé
+# Medium Shield
+## Large Leather Shield
+
+Found in:
+
+Dropped by:
+
+Sold by: Elleh Beach Nomadic Merchant
