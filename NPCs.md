@@ -1,3 +1,5 @@
+# The First Step Guide
+Tells you about Grace, and guides you to Stormveil
 # Merchant Kalé
 Is nice and tells you of other Nomadic merchants.
 | Item Name | Cost | Amount |
@@ -22,5 +24,3 @@ Is nice and tells you of other Nomadic merchants.
 |Note: Waypoint Ruins|200|1|
 # Elleh Beach Nomadic Merchant
 Is wary of strangers, but sells you nice things
-# The First Step Guide
-Tells you about Grace, and guides you to Stormveil
