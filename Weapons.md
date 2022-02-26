@@ -66,7 +66,7 @@ Found in:
 
 Dropped by:
 
-Sold by: [Merchant Kalé](https://github.com/ByPossum/EldenRingWiki/wiki/NPCs#merchant-kalé)
+Sold by: [Elleh Beach Nomadic Merchant](https://github.com/ByPossum/EldenRingWiki/wiki/NPCs#elleh-beach-nomadic-merchant)
 # Medium Shields
 ## Large Leather Shield
 
@@ -74,7 +74,7 @@ Found in:
 
 Dropped by:
 
-Sold by: [Elleh Beach Nomadic Merchant](https://github.com/ByPossum/EldenRingWiki/wiki/NPCs#elleh-beach-nomadic-merchant)
+Sold by: [Merchant Kalé](https://github.com/ByPossum/EldenRingWiki/wiki/NPCs#merchant-kalé)
 
 # Torch
 ## Torch
