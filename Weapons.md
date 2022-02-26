@@ -13,7 +13,7 @@ Found in:
 
 Dropped by:
 
-Sold by: Elleh Beach Nomadic Merchant
+Sold by: [Elleh Beach Nomadic Merchant](https://github.com/ByPossum/EldenRingWiki/wiki/NPCs#elleh-beach-nomadic-merchant)
 
 # Greatswords
 ## Lordsworn's Greatsword
@@ -40,7 +40,7 @@ Found in:
 
 Dropped by:
 
-Sold by: Elleh Beach Nomadic Merchant
+Sold by: [Elleh Beach Nomadic Merchant](https://github.com/ByPossum/EldenRingWiki/wiki/NPCs#elleh-beach-nomadic-merchant)
 # Flails
 ## Flail
 
@@ -57,21 +57,29 @@ Found in:
 
 Dropped by:
 
-Sold by: Elleh Beach Nomadic Merchant
+Sold by: [Elleh Beach Nomadic Merchant](https://github.com/ByPossum/EldenRingWiki/wiki/NPCs#elleh-beach-nomadic-merchant)
 
-# Small Shield
-# Iron Roundshield
+# Small Shields
+## Iron Roundshield
 
 Found in:
 
 Dropped by:
 
-Sold by: Merchant Kalé
-# Medium Shield
+Sold by: [Merchant Kalé](https://github.com/ByPossum/EldenRingWiki/wiki/NPCs#merchant-kalé)
+# Medium Shields
 ## Large Leather Shield
 
 Found in:
 
 Dropped by:
 
-Sold by: Elleh Beach Nomadic Merchant
+Sold by: [Elleh Beach Nomadic Merchant](https://github.com/ByPossum/EldenRingWiki/wiki/NPCs#elleh-beach-nomadic-merchant)
+
+# Torch
+## Torch
+Found in:
+
+Dropped by:
+
+Sold by: [Merchant Kalé](https://github.com/ByPossum/EldenRingWiki/wiki/NPCs#merchant-kalé)
