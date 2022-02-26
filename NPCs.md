@@ -24,3 +24,17 @@ Is nice and tells you of other Nomadic merchants.
 |Note: Waypoint Ruins|200|1|
 # Elleh Beach Nomadic Merchant
 Is wary of strangers, but sells you nice things
+| Item Name | Cost | Amount |
+|-----------|------|--------|
+|Neutralizing Boluses|600|5|
+|Stanching Boluses|600|3|
+|Stimulating Boluses|1500|2|
+|Armourers Cookbook [2]|600|1|
+|Broadsword|1800|1|
+|Club|600|1|
+|Shortbow|600|1|
+|Arrow|20|∞|
+|Bolt|40|∞|
+|Iron Roundshield|900|1|
+|Note: Land Squirts|200|1|
+|Note: Stonedigger Troll|400|1|
