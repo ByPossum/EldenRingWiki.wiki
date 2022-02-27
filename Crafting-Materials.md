@@ -23,3 +23,13 @@ Found in: [Church of Elleh](https://github.com/ByPossum/EldenRingWiki/wiki/Place
 Dropped by:
 
 Sold by:
+
+Used in:
+## Cracked Pot
+Found in:
+
+Dropped by:
+
+Sold by: [Merchant Kalé](https://github.com/ByPossum/EldenRingWiki/wiki/NPCs#merchant-kalé)
+
+Used in:
