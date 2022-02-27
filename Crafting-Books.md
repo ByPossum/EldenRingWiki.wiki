@@ -24,7 +24,7 @@ Unlocks:
 
 Obtained from: [Elleh Beach Nomadic Merchant](https://github.com/ByPossum/EldenRingWiki/wiki/NPCs#elleh-beach-nomadic-merchant)
 
-## Missionarys Cookbook
+## Missionarys Cookbook [1]
 Unlocks:
 * [Holy Water Pot](https://github.com/ByPossum/EldenRingWiki/wiki/Crafting#holy-water-pot)
 * [Roped Holy Water Pot](https://github.com/ByPossum/EldenRingWiki/wiki/Crafting#roped-holy-water-pot)
