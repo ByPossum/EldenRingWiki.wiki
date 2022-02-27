@@ -10,7 +10,7 @@ Undead in yellow garbs. Sometimes has a torch.
 
 Found in: Church of Elleh
 
-Drops: Aristocrat Garbs
+Drops: [Aristocrat Garbs](https://github.com/ByPossum/EldenRingWiki/wiki/Armour#aristocrat-garbs)
 
 # Crumbalious
 A sad tentacle giant. Suffers from arthritis in their knees.
