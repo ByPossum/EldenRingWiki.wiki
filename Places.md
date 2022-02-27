@@ -25,7 +25,7 @@ Horse jerk
 ### Hello Trumpet
 ### [Wandering Noble Ashes](https://github.com/ByPossum/EldenRingWiki/wiki/Ashes#wandering-noble-ashes)
 ## Crafting Materials
-### 3x Smouldering Butterflies
+### 3x [Smouldering Butterflys](https://github.com/ByPossum/EldenRingWiki/wiki/Crafting-Materials#smouldering-butterfly)
 ## Bosses
 ### Big Frank the Jank
 ## Enemies
