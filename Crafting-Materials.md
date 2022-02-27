@@ -1,5 +1,5 @@
 # Crafting Materials
-## Erdflower
+## Erdleaf
 Found in: [Church of Elleh](https://github.com/ByPossum/EldenRingWiki/wiki/Places#church-of-elleh), [Elleh Beach](https://github.com/ByPossum/EldenRingWiki/wiki/Places#elleh-beach)
 
 Dropped by:
