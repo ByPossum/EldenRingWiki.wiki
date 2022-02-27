@@ -1,5 +1,5 @@
 # Crafting Books
-## Nomadic Warriors Cookbook [1]
+## Nomadic Warrior's Cookbook [1]
 Unlocks:
 * [Bone Arrow](https://github.com/ByPossum/EldenRingWiki/wiki/Crafting#bone-arrow)
 * [Bone Arrow (Fletched) ](https://github.com/ByPossum/EldenRingWiki/wiki/Crafting#bone-arrow-fletched)
@@ -7,7 +7,7 @@ Unlocks:
 
 Obtained from: [Merchant Kalé](https://github.com/ByPossum/EldenRingWiki/wiki/NPCs#merchant-kalé)
 
-## Nomadic Warriors Cookbook [2]
+## Nomadic Warrior's Cookbook [2]
 Unlocks:
 * [Glowstone](https://github.com/ByPossum/EldenRingWiki/wiki/Crafting#glowstone)
 * [Invigorating Cured Meat](https://github.com/ByPossum/EldenRingWiki/wiki/Crafting#invigorating-cured-meat)
@@ -15,7 +15,7 @@ Unlocks:
 
 Obtained from: [Merchant Kalé](https://github.com/ByPossum/EldenRingWiki/wiki/NPCs#merchant-kalé)
 
-## Armourers Cookbook [2]
+## Armourer's Cookbook [2]
 Unlocks:
 * [Bone Arrow](https://github.com/ByPossum/EldenRingWiki/wiki/Crafting#firebone-arrow)
 * [Bone Arrow (Fletched) ](https://github.com/ByPossum/EldenRingWiki/wiki/Crafting#firebone-arrow-fletched)
@@ -24,7 +24,7 @@ Unlocks:
 
 Obtained from: [Elleh Beach Nomadic Merchant](https://github.com/ByPossum/EldenRingWiki/wiki/NPCs#elleh-beach-nomadic-merchant)
 
-## Missionarys Cookbook [1]
+## Missionary's Cookbook [1]
 Unlocks:
 * [Holy Water Pot](https://github.com/ByPossum/EldenRingWiki/wiki/Crafting#holy-water-pot)
 * [Roped Holy Water Pot](https://github.com/ByPossum/EldenRingWiki/wiki/Crafting#roped-holy-water-pot)
