@@ -1,6 +1,8 @@
 # The First Step Guide
+Found in: 
 Tells you about Grace and guides you to Stormveil
 # Merchant Kalé
+Found in: [Church of Elleh](https://github.com/ByPossum/EldenRingWiki/wiki/Places#church-of-elleh)
 Is nice and tells you of other Nomadic merchants.
 | Item Name | Cost | Amount |
 |-----------|------|--------|
@@ -23,6 +25,7 @@ Is nice and tells you of other Nomadic merchants.
 |[Note: Flask of Wonderous Physick](https://github.com/ByPossum/EldenRingWiki/wiki/Notes#flask-of-wonderous-physick)|200|1|
 |[Note: Waypoint Ruins](https://github.com/ByPossum/EldenRingWiki/wiki/Notes#waypoint-ruins)|200|1|
 # Elleh Beach Nomadic Merchant
+Found in: 
 Is wary of strangers, but sells you nice things
 | Item Name | Cost | Amount |
 |-----------|------|--------|
