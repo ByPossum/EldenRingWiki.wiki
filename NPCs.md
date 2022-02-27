@@ -11,11 +11,11 @@ Is nice and tells you of other Nomadic merchants.
 |Throwing Daggers|40|∞|
 |Telescope|500|1|
 |Furlcalling Finger Remedy|1000|5|
-|Cracked Pot|300|4|
+|[Cracked Pot](https://github.com/ByPossum/EldenRingWiki/wiki/Crafting-Materials#cracked-pot)|300|4|
 |Crafting Kit|300|1|
-|Nomadic Warriors Cookbook [1]|500|1|
-|Nomadic Warriors Cookbook [2]|500|1|
-|Missionary's Cookbook [1]|1000|1|
+|[Nomadic Warriors Cookbook [1]](https://github.com/ByPossum/EldenRingWiki/wiki/Crafting-Books#nomadic-warriors-cookbook-1)|500|1|
+|[Nomadic Warriors Cookbook [2]](https://github.com/ByPossum/EldenRingWiki/wiki/Crafting-Books#nomadic-warriors-cookbook-2)|500|1|
+|[Missionary's Cookbook](https://github.com/ByPossum/EldenRingWiki/wiki/Crafting-Books#missionarys-cookbook-1)|1000|1|
 |Arrow|20|∞|
 |Bolt|40|∞|
 |[Torch](https://github.com/ByPossum/EldenRingWiki/wiki/Weapons#torch)|200|1|
@@ -32,10 +32,10 @@ Found in: [Elleh Beach](https://github.com/ByPossum/EldenRingWiki/wiki/Places#el
 Is wary of strangers, but sells you nice things
 | Item Name | Cost | Amount |
 |-----------|------|--------|
-|Neutralizing Boluses|600|5|
+|[Neutralizing Boluses](https://github.com/ByPossum/EldenRingWiki/wiki/Crafting#neutralizing-boluses)|600|5|
 |Stanching Boluses|600|3|
 |Stimulating Boluses|1500|2|
-|Armourers Cookbook [2]|600|1|
+|[Armourer's Cookbook [2]](https://github.com/ByPossum/EldenRingWiki/wiki/Crafting-Books#armourers-cookbook-2)|600|1|
 |[Broadsword](https://github.com/ByPossum/EldenRingWiki/wiki/Weapons#broadsword)|1800|1|
 |[Club](https://github.com/ByPossum/EldenRingWiki/wiki/Weapons#club)|600|1|
 |[Shortbow](https://github.com/ByPossum/EldenRingWiki/wiki/Weapons#short-bow)|600|1|
