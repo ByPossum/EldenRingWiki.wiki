@@ -38,7 +38,7 @@ Large tentacle mass on the beach. Severable tentacles. Punch in the face.
 
 Found in: [Elleh Beach](https://github.com/ByPossum/EldenRingWiki/wiki/Places#elleh-beach)
 
-Drops: Ovary
+Drops: [Land Octopus Overy](https://github.com/ByPossum/EldenRingWiki/wiki/Crafting-Materials#land-octopus-overy)
 
 # Unobservant Knights
 Knights you can sneak up upon fairly easily. Uses swords, hammers, tower shields, torches and spears
