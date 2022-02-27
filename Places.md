@@ -37,7 +37,7 @@ Horse jerk
 ## Items
 ### [Ashes of War: Stomp (Sweep)](https://github.com/ByPossum/EldenRingWiki/wiki/Ashes-of-War#stamp-sweep)
 ## Crafting Materials
-### Flame Butterfly
+### [Smouldering Butterfly](https://github.com/ByPossum/EldenRingWiki/wiki/Crafting-Materials#smouldering-butterfly)
 ## Bosses
 
 ## Enemies
