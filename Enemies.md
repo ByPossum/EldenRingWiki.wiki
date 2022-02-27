@@ -45,4 +45,4 @@ Knights you can sneak up upon fairly easily. Uses swords, hammers, tower shields
 
 Found in: [Church of Elleh](https://github.com/ByPossum/EldenRingWiki/wiki/Places#church-of-elleh)
 
-Drops: [Tree and Beast Surcoat](https://github.com/ByPossum/EldenRingWiki/wiki/Armour#tree-and-beast-surcoat)
+Drops: [Tree-and-Beast Surcoat](https://github.com/ByPossum/EldenRingWiki/wiki/Armour#tree-and-beast-surcoat)
