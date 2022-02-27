@@ -14,14 +14,14 @@ Is nice and tells you of other Nomadic merchants.
 |Missionary's Cookbook [1]|1000|1|
 |Arrow|20|∞|
 |Bolt|40|∞|
-|Torch|200|1|
-|Large Leather Shield|600|1|
-|Chain Coif|1000|1|
-|Chain Armour|1500|1|
-|Chain Gauntlets|1000|1|
-|Chain Leggings|1000|1|
-|Note: Flask Of Wonderous Physick|200|1|
-|Note: Waypoint Ruins|200|1|
+|[Torch](https://github.com/ByPossum/EldenRingWiki/wiki/Weapons#torch)|200|1|
+|[Large Leather Shield](https://github.com/ByPossum/EldenRingWiki/wiki/Weapons#large-leather-shield)|600|1|
+|[Chain Coif](https://github.com/ByPossum/EldenRingWiki/wiki/Armour#chain-coif)|1000|1|
+|[Chain Armour](https://github.com/ByPossum/EldenRingWiki/wiki/Armour#chain-armour)|1500|1|
+|[Chain Gauntlets](https://github.com/ByPossum/EldenRingWiki/wiki/Armour#chain-gauntlets)|1000|1|
+|[Chain Leggings](https://github.com/ByPossum/EldenRingWiki/wiki/Armour#chain-leggings)|1000|1|
+|[Note: Flask of Wonderous Physick](https://github.com/ByPossum/EldenRingWiki/wiki/Notes#flask-of-wonderous-physick)|200|1|
+|[Note: Waypoint Ruins](https://github.com/ByPossum/EldenRingWiki/wiki/Notes#waypoint-ruins)|200|1|
 # Elleh Beach Nomadic Merchant
 Is wary of strangers, but sells you nice things
 | Item Name | Cost | Amount |
@@ -30,11 +30,11 @@ Is wary of strangers, but sells you nice things
 |Stanching Boluses|600|3|
 |Stimulating Boluses|1500|2|
 |Armourers Cookbook [2]|600|1|
-|Broadsword|1800|1|
-|Club|600|1|
-|Shortbow|600|1|
+|[Broadsword](https://github.com/ByPossum/EldenRingWiki/wiki/Weapons#broadsword)|1800|1|
+|[Club](https://github.com/ByPossum/EldenRingWiki/wiki/Weapons#club)|600|1|
+|[Shortbow](https://github.com/ByPossum/EldenRingWiki/wiki/Weapons#short-bow)|600|1|
 |Arrow|20|∞|
 |Bolt|40|∞|
-|Iron Roundshield|900|1|
-|Note: Land Squirts|200|1|
-|Note: Stonedigger Troll|400|1|
+|[Iron Roundshield](https://github.com/ByPossum/EldenRingWiki/wiki/Weapons#iron-roundshield)|900|1|
+|[Note: Land Squirts](https://github.com/ByPossum/EldenRingWiki/wiki/Notes#land-squirts)|200|1|
+|[Note: Stonedigger Trolls](https://github.com/ByPossum/EldenRingWiki/wiki/Notes#stonedigger-trolls)|400|1|
