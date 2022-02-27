@@ -18,7 +18,7 @@ Sold by:
 Used in: Bone knife
 
 ## Smouldering Butterfly
-Found in: [Church of Elleh](https://github.com/ByPossum/EldenRingWiki/wiki/Places#church-of-elleh), [Elleh Beach](https://github.com/ByPossum/EldenRingWiki/wiki/Places#elleh-beach)
+Found in: [Church of Elleh](https://github.com/ByPossum/EldenRingWiki/wiki/Places#church-of-elleh), [Elleh Beach](https://github.com/ByPossum/EldenRingWiki/wiki/Places#elleh-beach), [Stormfoot Catacombs](https://github.com/ByPossum/EldenRingWiki/wiki/Places#stormfoot-catacombs)
 
 Dropped by:
 
