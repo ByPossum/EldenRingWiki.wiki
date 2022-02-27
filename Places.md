@@ -6,14 +6,14 @@ Nomad merchant
 ## Items
 
 ## Crafting Materials
-### [Beast Liver](https://github.com/ByPossum/EldenRingWiki/wiki/Crafting-Materials#beast-liver)
-### [Erdleaf Flower](https://github.com/ByPossum/EldenRingWiki/wiki/Crafting-Materials#erdleaf-flower)
-### [Heavy Beast Bone](https://github.com/ByPossum/EldenRingWiki/wiki/Crafting-Materials#heavy-beast-bone)
-### [Mushroom](https://github.com/ByPossum/EldenRingWiki/wiki/Crafting-Materials#mushroom)
-### [Root Resin](https://github.com/ByPossum/EldenRingWiki/wiki/Crafting-Materials#root-resin)
-### [Rowa Fruit](https://github.com/ByPossum/EldenRingWiki/wiki/Crafting-Materials#rowa-fruit)
-### [Ruin Fragment](https://github.com/ByPossum/EldenRingWiki/wiki/Crafting-Materials#ruin-fragment)
-### [Thin Beast Bones](https://github.com/ByPossum/EldenRingWiki/wiki/Crafting-Materials#thin-beast-bones)
+* [Beast Liver](https://github.com/ByPossum/EldenRingWiki/wiki/Crafting-Materials#beast-liver)
+* [Erdleaf Flower](https://github.com/ByPossum/EldenRingWiki/wiki/Crafting-Materials#erdleaf-flower)
+* [Heavy Beast Bone](https://github.com/ByPossum/EldenRingWiki/wiki/Crafting-Materials#heavy-beast-bone)
+* [Mushroom](https://github.com/ByPossum/EldenRingWiki/wiki/Crafting-Materials#mushroom)
+* [Root Resin](https://github.com/ByPossum/EldenRingWiki/wiki/Crafting-Materials#root-resin)
+* [Rowa Fruit](https://github.com/ByPossum/EldenRingWiki/wiki/Crafting-Materials#rowa-fruit)
+* [Ruin Fragment](https://github.com/ByPossum/EldenRingWiki/wiki/Crafting-Materials#ruin-fragment)
+* [Thin Beast Bones](https://github.com/ByPossum/EldenRingWiki/wiki/Crafting-Materials#thin-beast-bones)
 
 ## Bosses
 ### Michael
