@@ -10,7 +10,7 @@ Is nice and tells you of other Nomadic merchants.
 |-----------|------|--------|
 |Throwing Daggers|40|∞|
 |Telescope|500|1|
-|Furlcalling Finger Remedy|1000|5|
+|[Furlcalling Finger Remedy](https://github.com/ByPossum/EldenRingWiki/wiki/Crafting#furlcalling-finger-remedy)|1000|5|
 |[Cracked Pot](https://github.com/ByPossum/EldenRingWiki/wiki/Crafting-Materials#cracked-pot)|300|4|
 |Crafting Kit|300|1|
 |[Nomadic Warriors Cookbook [1]](https://github.com/ByPossum/EldenRingWiki/wiki/Crafting-Books#nomadic-warriors-cookbook-1)|500|1|
