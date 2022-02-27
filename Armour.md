@@ -4,7 +4,7 @@ Found in:
 
 Dropped by:
 
-Sold by:
+Sold by: [Merchant Kalé](https://github.com/ByPossum/EldenRingWiki/wiki/NPCs#merchant-kalé)
 
 ## Godrick Soldier Helm
 Found in:
@@ -19,7 +19,7 @@ Found in:
 
 Dropped by:
 
-Sold by:
+Sold by: [Merchant Kalé](https://github.com/ByPossum/EldenRingWiki/wiki/NPCs#merchant-kalé)
 
 ## Tree-and-Beast Surcoat
 Found in: 
@@ -48,7 +48,7 @@ Found in:
 
 Dropped by:
 
-Sold by:
+Sold by: [Merchant Kalé](https://github.com/ByPossum/EldenRingWiki/wiki/NPCs#merchant-kalé)
 
 ## Godrick Soldier Gauntlets
 Found in:
@@ -70,7 +70,7 @@ Found in:
 
 Dropped by:
 
-Sold by:
+Sold by: [Merchant Kalé](https://github.com/ByPossum/EldenRingWiki/wiki/NPCs#merchant-kalé)
 
 ## Godrick Soldier Greaves
 Found in:
