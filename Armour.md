@@ -35,6 +35,13 @@ Dropped by:
 
 Sold by:
 
+## Aristocrat Garbs
+Found in:
+
+Dropped by: [Undead Aristocrats](https://github.com/ByPossum/EldenRingWiki/wiki/Enemies#undead-aristocrats)
+
+Sold by:
+
 # Arms
 ## Chain Gauntlets
 Found in:
