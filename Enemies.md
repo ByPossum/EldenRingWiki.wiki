@@ -1,48 +1,48 @@
 # Franklins
 Lil' pig gargoyles. Sometimes they throw daggers, sometimes they have Forked Hatchets
 
-Found in: Stormfoot Catacombs
+Found in: [Stormfoot Catacombs](https://github.com/ByPossum/EldenRingWiki/wiki/Places#stormfoot-catacombs)
 
-Drops: Forked Hatchet
+Drops: [Forked Hatchet](https://github.com/ByPossum/EldenRingWiki/wiki/Weapons#forked-hatchet)
 
 # Undead Aristocrats
 Undead in yellow garbs. Sometimes has a torch.
 
-Found in: Church of Elleh
+Found in: [Church of Elleh](https://github.com/ByPossum/EldenRingWiki/wiki/Places#church-of-elleh)
 
 Drops: [Aristocrat Garbs](https://github.com/ByPossum/EldenRingWiki/wiki/Armour#aristocrat-garbs)
 
 # Crumbalious
 A sad tentacle giant. Suffers from arthritis in their knees.
 
-Found in: Beach
+Found in: [Elleh Beach](https://github.com/ByPossum/EldenRingWiki/wiki/Places#elleh-beach)
 
 Drops:
 
 # Gabblas
 Kangaroo squirrels
 
-Found in: Church of Elleh
+Found in: [Church of Elleh](https://github.com/ByPossum/EldenRingWiki/wiki/Places#church-of-elleh)
 
-Drops: Thin beast bone
+Drops: [Thin Beast Bone](https://github.com/ByPossum/EldenRingWiki/wiki/Crafting-Materials#thin-beast-bone)
 
 # Tumblegoat
 Goats don't move like that!
 
-Found in: Church of Elleh
+Found in: [Church of Elleh](https://github.com/ByPossum/EldenRingWiki/wiki/Places#church-of-elleh)
 
-Drops: Thin beast bone
+Drops: [Thin Beast Bone](https://github.com/ByPossum/EldenRingWiki/wiki/Crafting-Materials#thin-beast-bone)
 
 # Flambulent Spandwanddler
 Large tentacle mass on the beach. Severable tentacles. Punch in the face.
 
-Found in: Beach
+Found in: [Elleh Beach](https://github.com/ByPossum/EldenRingWiki/wiki/Places#elleh-beach)
 
 Drops: Ovary
 
 # Unobservant Knights
 Knights you can sneak up upon fairly easily. Uses swords, hammers, tower shields, torches and spears
 
-Found in: Church of Elleh
+Found in: [Church of Elleh](https://github.com/ByPossum/EldenRingWiki/wiki/Places#church-of-elleh)
 
-Drops: 
+Drops: [Tree and Beast Surcoat](https://github.com/ByPossum/EldenRingWiki/wiki/Armour#tree-and-beast-surcoat)
