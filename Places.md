@@ -1,3 +1,13 @@
+# Limgrave
+## NPCs
+Grace Guide
+## Items
+
+## Crafting Materials
+
+## Bosses
+
+## Enemies
 
 # Church of Elleh
 ## NPCs
