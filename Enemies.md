@@ -87,7 +87,7 @@ A larger cousin of the Stinky Flower. In addition to the poisonous cloud, can su
 
 Found in: Mistwood Graveyard
 
-Drops: Poisonbloom
+Drops: Poisonbloom, Miranda Flower
 
 # Night's Cavalry
 Somewhere between Michael and a Ringwraith.
