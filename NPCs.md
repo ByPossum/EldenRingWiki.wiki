@@ -44,3 +44,6 @@ Is wary of strangers, but sells you nice things
 |[Iron Roundshield](https://github.com/ByPossum/EldenRingWiki/wiki/Weapons#iron-roundshield)|900|1|
 |[Note: Land Squirts](https://github.com/ByPossum/EldenRingWiki/wiki/Notes#land-squirts)|200|1|
 |[Note: Stonedigger Trolls](https://github.com/ByPossum/EldenRingWiki/wiki/Notes#stonedigger-trolls)|400|1|
+
+# Mistwood Nomadic Merchant
+Is a wee bit suspicious, found when travelling south past Mistwood ruins. Turn left off the trail immediately before you run into the demihumans. Leaves a message by the roadside reading "Open for Business". Claims to be hungry, but sells a lot of meat. 
