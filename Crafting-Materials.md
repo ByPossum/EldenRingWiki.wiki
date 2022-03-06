@@ -20,7 +20,7 @@ Used in: Bone knife
 ## Heavy Beast Bone
 Found in:
 
-Dropped by:
+Dropped by: Boars, Common Bears.
 
 Sold by:
 
