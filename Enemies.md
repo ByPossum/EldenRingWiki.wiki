@@ -53,3 +53,10 @@ Massive bear-lookin' creatures with lighter patterns on their chest. Deceptively
 Found in: [Mistwoods] & Once in Northern Limgrave.
 
 Drops: Unknown.
+
+# Common Bear
+A standard brown bear. Decent bulk, but easily staggerable. 
+
+Found in: Limgrave and Mistwoods.
+
+Drops: Hefty Beast Bone (1-2). 
