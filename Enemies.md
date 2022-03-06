@@ -5,6 +5,13 @@ Found in: [Stormfoot Catacombs](https://github.com/ByPossum/EldenRingWiki/wiki/P
 
 Drops: [Forked Hatchet](https://github.com/ByPossum/EldenRingWiki/wiki/Weapons#forked-hatchet)
 
+# Bat Demon
+Large, flying bat-like creatures with orange-brown wings. Low health, but flight makes them difficult. Will swoop to attack multiple time with their claws or shoot projectile sound waves ata distance.
+
+Found in: Anywhere there are crucifixes, which they seem to linger around.
+
+Drops: Unknown.
+
 # Undead Aristocrats
 Undead in yellow garbs. Sometimes has a torch.
 
