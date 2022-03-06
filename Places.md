@@ -61,9 +61,17 @@ Horse jerk
 ### [Flambulent Spandwanddler](https://github.com/ByPossum/EldenRingWiki/wiki/Enemies#flambulent-spandwanddler)
 ### [Crumbalious](https://github.com/ByPossum/EldenRingWiki/wiki/Enemies#crumbalious)
 
-#Fort Haight
+# Fort Haight
 
 Enemies: Heavy Knight, Pothead, Unobservant Knights, Demihumans
 
 Items: Blood Roses
+
+# Mistwoods
+
+# Mistwoods Graveyard
+
+Enemies: Stinky Flowers, Super Stinky Flowers, Those That Dwell Within Death
+
+Items: Sacrifical Twig, Poisonblooms
 
