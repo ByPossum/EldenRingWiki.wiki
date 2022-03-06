@@ -46,3 +46,10 @@ Knights you can sneak up upon fairly easily. Uses swords, hammers, tower shields
 Found in: [Church of Elleh](https://github.com/ByPossum/EldenRingWiki/wiki/Places#church-of-elleh)
 
 Drops: [Tree-and-Beast Surcoat](https://github.com/ByPossum/EldenRingWiki/wiki/Armour#tree-and-beast-surcoat)
+
+# Gold-Tinged Bears
+Massive bear-lookin' creatures with lighter patterns on their chest. Deceptively fast. Has a decent grapple attack and a fair chunk of health. IF there's Gold-Tinged Excrement around, you'll probably encounter the bears that made it.
+
+Found in: [Mistwoods] & Once in Northern Limgrave.
+
+Drops: Unknown.
