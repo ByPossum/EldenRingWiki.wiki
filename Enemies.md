@@ -74,3 +74,17 @@ All manner of skeletal beings fall under this classification. Usually resemble l
 Found in: Literally every graveyard ever. 
 
 Drops: Unknown.
+
+# Stinky Flowers
+A purple flower atop a short stalk. Only attacks by produces clouds of poison that sort of waft in a direction.
+
+Found in: Mistwood Graveyard
+
+Drops: Poisonblooms
+
+# Super Stinky Flower
+A larger cousin of the Stinky Flower. In addition to the poisonous cloud, can summon beams of light that rain from the sky. The tell for this attack is the flower reaching upwards.
+
+Found in: Mistwood Graveyard
+
+Drops: Poisonbloom
