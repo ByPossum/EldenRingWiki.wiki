@@ -67,3 +67,10 @@ A standard brown bear. Decent bulk, but easily staggerable.
 Found in: Limgrave and Mistwoods.
 
 Drops: Hefty Beast Bone (1-2). 
+
+# Those That Dwell Within Death
+All manner of skeletal beings fall under this classification. Usually resemble living knights. Some have scythes and dark robes, these are capable of summoning an underwhelming homing skull that damages things, probably. 
+
+Found in: Literally every graveyard ever. 
+
+Drops: Unknown.
