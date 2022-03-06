@@ -88,3 +88,8 @@ A larger cousin of the Stinky Flower. In addition to the poisonous cloud, can su
 Found in: Mistwood Graveyard
 
 Drops: Poisonbloom
+
+# Night's Cavalry
+Somewhere between Michael and a Ringwraith.
+
+Found in: Bridges in Limgrave, I think. Only suring the night.
